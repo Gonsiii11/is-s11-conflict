@@ -5,11 +5,7 @@ Exercise repository for session 11: merge conflicts.
 ## Interface
 
 - `set(key, value)`: stores the value under the key.
-<<<<<<< HEAD
-- `get(key, default=None)`: returns the value, or `default` if the key does not exist.
-=======
-- `get(key)`: returns the value. Raises `KeyError` if the key does not exist.
->>>>>>> feat/strict-get
+- `get(key, default=None)`: returns the value. If the key does not exist, returns `default` if given, otherwise raises `KeyError`.
 - `delete(key)`: removes the key.
 
 ## Run the tests
